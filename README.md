@@ -50,16 +50,6 @@ The system works in four layers:
 
 Python · pandas · scikit-learn (Isolation Forest) · statsmodels (ARIMAX) · TensorFlow/Keras (CNN-LSTM) · FinBERT (transformers) · GDELT API · Gemini API · Streamlit
 
-## Getting started
-
-```bash
-git clone <repo-url>
-cd <repo-name>
-pip install -r requirements.txt
-streamlit run app.py
-```
-
-> Adjust the entry-point filename and folder layout above to match the actual repo structure.
 
 ## Results
 
