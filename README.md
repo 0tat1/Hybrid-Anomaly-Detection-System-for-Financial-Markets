@@ -64,13 +64,3 @@ streamlit run app.py
 ## Results
 
 The hybrid approach was validated on the five instruments above; combining statistical/ML detection with news-based verification reduced false-positive anomaly flags compared to using quantitative detectors alone, and the Gemini-generated explanations made flagged anomalies interpretable without manually digging through news archives.
-
-## Future work
-
-- Expand to a wider range of assets
-- Integrate real-time market data streams instead of daily batch data
-- Fine-tune FinBERT on domain-specific financial text
-- Explore alternative methods for aggregating detector signals
-
----
-*Originally developed as a bachelor's thesis; adapted here as a standalone project.*
