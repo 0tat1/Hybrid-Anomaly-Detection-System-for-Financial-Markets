@@ -1,0 +1,14 @@
+pandas
+numpy
+matplotlib
+seaborn
+yfinance
+statsmodels
+scikit-learn
+python-dotenv
+requests
+tensorflow
+scipy
+streamlit
+google-generativeai
+plotly
